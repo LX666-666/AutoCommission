@@ -28,8 +28,8 @@
       "y": 1936.5986328125
     },
     {
-      "action": "anemo_collect",
-      "action_params": "",
+      "action": "combat_script",
+      "action_params": "wait(1.5);砂糖 e,wait(1),attack(1.5);鹿野院平藏 attack(1.5);流浪者 attack(1.5);闲云 attack(1.5);蓝砚 attack(1.5);琴 e(wait);温迪 e(wait);枫原万叶 e(wait);珐露珊 e(wait);琳妮特 e(wait);早柚 e(wait)",
       "id": 2,
       "locked": false,
       "move_mode": "walk",
