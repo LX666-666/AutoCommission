@@ -1,0 +1,24 @@
+{
+  "info": {
+    "name": "冒险家测验冒险诀窍-4b",
+    "type": "collect",
+    "author": "shulkx",
+    "version": "1.0",
+    "description": "拍完塞西莉亚花后走到花跟前采摘（坐标是这一步委托追踪给的位置）",
+    "map_name": "Teyvat",
+    "bgi_version": "0.45.0",
+    "tags": [],
+    "last_modified_time": 1796529201421
+  },
+  "positions": [
+    {
+      "id": 1,
+      "x": -1681.47,
+      "y": 2482.88,
+      "action": "",
+      "move_mode": "walk",
+      "action_params": "",
+      "type": "target"
+    }
+  ]
+}

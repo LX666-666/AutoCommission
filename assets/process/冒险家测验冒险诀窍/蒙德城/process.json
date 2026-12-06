@@ -32,18 +32,19 @@
     "note": "键鼠脚本"
   },
   {
-  "type": "自动任务",
-  "data": {
-    "action": "enable",
-    "taskType": "AutoPick"
-  },
-  "note": "启用自动拾取"
+    "type": "自动任务",
+    "data": {
+      "action": "enable",
+      "taskType": "AutoPick"
+    },
+    "note": "启用自动拾取（会顶掉自动剧情）"
   },
   {
     "type": "追踪委托",
     "data": {
-      "name": "采摘",
-      "iconType": "Bigmap"
+      "npc": "采摘",
+      "iconType": "Bigmap",
+      "autoTalk": true
     },
     "note": "采摘嘟嘟莲"
   },
@@ -53,7 +54,7 @@
       "action": "enable",
       "taskType": "AutoSkip"
     },
-    "note": "开启自动剧情"
+    "note": "重新开启自动剧情（启用自动拾取时被关掉了）"
   },
   {
     "type": "地图追踪",
@@ -66,18 +67,32 @@
     "note": "键鼠脚本"
   },
   {
-  "type": "自动任务",
-  "data": {
-    "action": "enable",
-    "taskType": "AutoPick"
+    "type": "自动任务",
+    "data": {
+      "action": "enable",
+      "taskType": "AutoPick"
+    },
+    "note": "启用自动拾取（会顶掉自动剧情）"
   },
   {
-    "type": "追踪委托",
-    "data": {
-      "name": "采摘",
-      "iconType": "Bigmap"
-    },
-    "note": "采摘小灯草"
+    "type": "地图追踪",
+    "data": "冒险家测验冒险诀窍-3b.json",
+    "note": "走到小灯草跟前（离拍照点只有 3～4 米，用委托图标找方向会报「视野调整超时」）"
+  },
+  {
+    "type": "按键",
+    "data": "F",
+    "note": "采摘小灯草（旁边常有松果，第一下可能先捡了别的）"
+  },
+  {
+    "type": "等待",
+    "data": 1000,
+    "note": "等一下"
+  },
+  {
+    "type": "按键",
+    "data": "F",
+    "note": "再按一下"
   },
   {
     "type": "自动任务",
@@ -85,7 +100,7 @@
       "action": "enable",
       "taskType": "AutoSkip"
     },
-    "note": "开启自动剧情"
+    "note": "重新开启自动剧情（启用自动拾取时被关掉了）"
   },
   {
     "type": "地图追踪",
@@ -98,18 +113,32 @@
     "note": "键鼠脚本"
   },
   {
-  "type": "自动任务",
-  "data": {
-    "action": "enable",
-    "taskType": "AutoPick"
+    "type": "自动任务",
+    "data": {
+      "action": "enable",
+      "taskType": "AutoPick"
+    },
+    "note": "启用自动拾取（会顶掉自动剧情）"
   },
   {
-    "type": "追踪委托",
-    "data": {
-      "name": "采摘",
-      "iconType": "Bigmap"
-    },
-    "note": "采摘塞西莉亚花"
+    "type": "地图追踪",
+    "data": "冒险家测验冒险诀窍-4b.json",
+    "note": "走到塞西莉亚花跟前（离拍照点只有 3～4 米，用委托图标找方向会报「视野调整超时」）"
+  },
+  {
+    "type": "按键",
+    "data": "F",
+    "note": "采摘塞西莉亚花（旁边如果还有别的可拾取物，第一下可能先捡了别的）"
+  },
+  {
+    "type": "等待",
+    "data": 1000,
+    "note": "等一下"
+  },
+  {
+    "type": "按键",
+    "data": "F",
+    "note": "再按一下"
   },
   {
     "type": "自动任务",
@@ -117,7 +146,7 @@
       "action": "enable",
       "taskType": "AutoSkip"
     },
-    "note": "开启自动剧情"
+    "note": "重新开启自动剧情（启用自动拾取时被关掉了）"
   },
   {
     "type": "地图追踪",
