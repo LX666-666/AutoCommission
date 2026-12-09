@@ -110,8 +110,9 @@
       "id": 13,
       "x": -1256.12,
       "y": 2440.03,
-      "action": "",
+      "action": "combat_script",
       "move_mode": "walk",
+      "action_params": "keypress(1),wait(0.4),keypress(E),wait(0.6),attack(1),keypress(2),wait(0.4),keypress(E),wait(0.6),attack(1),keypress(3),wait(0.4),keypress(E),wait(0.6),attack(1),keypress(4),wait(0.4),keypress(E),wait(0.6),attack(1)",
       "type": "path"
     }
   ]
